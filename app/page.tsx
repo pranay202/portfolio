@@ -72,7 +72,7 @@ export default function Home() {
 
       <footer className="py-20 border-t border-white/5 text-center">
         <p className="text-xs font-bold tracking-[0.3em] uppercase opacity-40">
-          © 2026 PK Studio. Built with Precision.
+          © {new Date().getFullYear()} PK Studio. Built with Precision.
         </p>
       </footer>
     </main>

@@ -36,8 +36,8 @@ export default function RootLayout({
         {/* Google One Tap */}
         <Script src="https://accounts.google.com/gsi/client" strategy="beforeInteractive" />
       </head>
-      <body className={cn("antialiased font-sans", fontMono.variable, inter.variable)} suppressHydrationWarning>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+      <body className={cn("antialiased font-sans", fontMono.variable, inter.variable)}>
+        <ThemeProvider>
           {children}
           <AIAssistant />
         </ThemeProvider>

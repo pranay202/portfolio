@@ -1,4 +1,4 @@
-import { nvidia } from "@/lib/ai/nvidia";
+import { openai } from "@ai-sdk/openai";
 import { streamText } from "ai";
 import { getRelevantContext } from "@/lib/ai/vectorSearch";
 import dbConnect from "@/lib/db";
@@ -37,9 +37,9 @@ export async function POST(req: Request) {
       ${contextText}
     `;
 
-    // 3. Call AI SDK with NVIDIA NIM
+    // 3. Call AI SDK
     const result = await streamText({
-      model: nvidia(process.env.NVIDIA_MODEL || "openai/gpt-oss-20b"),
+      model: openai("gpt-4-turbo"),
       system: systemPrompt,
       messages,
     });
